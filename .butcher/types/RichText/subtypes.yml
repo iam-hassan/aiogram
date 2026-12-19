@@ -1,5 +1,0 @@
-extra_items:
-  - String
-  - Array of RichText
-discriminator: "type"
-fail_fast: true
