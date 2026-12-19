@@ -1,3 +1,13 @@
+.. imported-from-upstream
+
+.. note::
+
+   Originally created by `@aiogram <https://github.com/aiogram>`_ in
+   `aiogram/aiogram <https://github.com/aiogram/aiogram>`_. Imported under the MIT license with the
+   original commit history, license, and credits preserved.
+
+----
+
 #######
 aiogram
 #######
